@@ -1,0 +1,8 @@
+codeguard-ufc/
+├── requirements.txt      # Dependencies (google-genai, pydantic, gradio)
+├── schemas.py            # Strict Pydantic schema for extraction (AI Extracts)
+├── rules.py              # Deterministic UFC/NFPA rule engine (Python Decides)
+├── app.py                # Gradio UI + Human-in-the-Loop sign-off view
+└── evals/
+    └── test_cases.py     # Adversarial & missing-data tests
+    
